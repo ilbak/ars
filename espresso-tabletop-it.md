@@ -15,16 +15,13 @@ Affinché tutto non sia solo un'iperbole fantasiosa, è consuetudine utilizzare 
 
 > **Regola generale di arrotondamento:** Tutti i calcoli frazionari si arrotondano **per eccesso**, con un **minimo di 1** dove applicabile (come nel recupero tramite riposo).
 
----
-
 ## Indice
+
 1. [Il Personaggio](#1-il-personaggio)
 2. [Attitudini e Prove (1d10)](#2-attitudini-e-prove-1d10)
 3. [Equipaggiamento e Magia](#3-equipaggiamento-e-magia)
 4. [Ritmo di Gioco e Turni](#4-ritmo-di-gioco-e-turni)
 5. [Tabella Rapida di Consultazione](#5-tabella-rapida-di-consultazione)
-
----
 
 ## 1. Il Personaggio
 
@@ -37,6 +34,7 @@ Ogni giocatore crea il proprio personaggio distribuendo **10 Punti Creazione** t
 > **Livelli di partenza (opzionale per il Magister):** `5` Debole · `10` Normale · `15` Esperto · `20` Eroico.
 
 ### Valori Derivati
+
 * **Punti Ferita (PF massimi):** $\text{Corpus} \times 2$. Se i PF scendono oltre lo `0` (o vengono esauriti secondo la gestione del Magister), il personaggio muore ed esce dal gioco.
 * **Carico massimo:** Pari ai **PF massimi** del personaggio (numero massimo di oggetti d'equipaggiamento trasportabili).
 * **Movimento:** Pari al valore di **Celeritas** (espresso in **metri** per azione).
@@ -44,9 +42,7 @@ Ogni giocatore crea il proprio personaggio distribuendo **10 Punti Creazione** t
 * **Denari iniziali:** Pari a $\text{Animus} \times 1$.
 * **Mana:** Pari a $\text{Animus} \times 3$ (riserva totale di energia magica).
 
-> **Esempio:** Rogar ha **Corpus 5**, **Celeritas 3** e **Animus 2**. Ottiene **10 PF massimi**, carico massimo **10**, Movimento **3 metri**, Gittata **6 metri**, **2 denari iniziali** e **6 Mana**.
-
----
+> **Esempio:** Luca crea il suo personaggio: *"Rogar è un guerriero che vive di espedienti e viaggia per il mondo"*. Annoterà sulla sua scheda: **Corpus 5**, **Celeritas 3** e **Animus 2**. Avrà quindi **10 PF massimi**, carico massimo **10**, Movimento **3 metri**, Gittata **6 metri**, **2 denari iniziali** e **6 Mana**.
 
 ## 2. Attitudini e Prove (1d10)
 
@@ -57,54 +53,65 @@ Quando un personaggio compie un'azione rischiosa o rilevante (combattere, cercar
 * **Critico negativo (`10`):** Il risultato **10** è sempre un fallimento disastroso.
 * **Margine di successo:** In caso di successo, il numero di successi è dato da:
 
-$$\text{Successi} = \text{Valore Attitudine (con bonus)} - \text{Risultato del 1d10}$$
+$$
+\text{Successi} = \text{Valore Attitudine (con bonus)} - \text{Risultato del 1d10}
+$$
 
 ### Applicazione dei successi
+
 * **Combattimento in mischia:** Ogni successo infligge **1 punto di danno** (scalato prima dall'Armatura del bersaglio e poi dai suoi PF).
 * **Attacchi a distanza:** Ogni metro oltre la **Gittata** applica un **malus di `-1`** al tiro. I successi indicano i danni inflitti.
 * **Ricerca (Animus):** I successi indicano il raggio in **metri** intorno al personaggio in cui si individuano indizi, dettagli nascosti o trappole.
 * **Azioni competitive:** Tra due personaggi che si affrontano direttamente, vince chi ottiene più successi.
 * **Azioni cooperative:** Un personaggio che aiuta può sommare **metà dei propri successi** (o fallimenti, arrotondati per eccesso) a quelli di chi compie l'azione principale.
 
----
+> **Esempio:** Rogar usa la sua Attitudine **Animus 2** per cercare intorno a sé. Luca tira il dado e ottiene `1`. Essendo `1` inferiore a `2` (il valore usato), l'azione riesce con **1 successo** ($2 - 1 = 1$). Rogar individua così indizi, segreti o trappole entro **1 metro** attorno a sé.
 
 ## 3. Equipaggiamento e Magia
 
 ### Oggetti, Bonus e Armatura
-* **Regola lampo sul valore:** Ogni oggetto vale **1 denaro** per ogni **+1 di bonus** concesso, **1 PF curato** o **1 punto di danno** inflitto (es. una spada che dà `+3` in attacco con Corpus costa **3 denari**). Con i denari iniziali ($\text{Animus} \times 1$) si acquistano solo oggetti basilari; oggetti più potenti o rari sono riservati a ricompense, scoperte o mercanti avanzati.
+
+* **Regola base sul valore:** Ogni oggetto vale **1 denaro** per ogni **+1 di bonus** concesso, **1 PF curato** o **1 punto di danno** inflitto (es. una spada che dà `+3` in attacco con Corpus costa **3 denari**). Con i denari iniziali ($\text{Animus} \times 1$) si acquistano solo oggetti basilari; oggetti più potenti o rari sono riservati a ricompense, scoperte o mercanti avanzati.
 * **Bonus alle Attitudini:** Armi e strumenti aggiungono un bonus all'Attitudine associata **solo** nelle azioni relative al loro uso. Il bonus totale ottenuto dall'equipaggiamento **non può mai superare** il valore base dell'Attitudine potenziata.
 * **Azioni di equipaggiamento:** **Estrarre** o **rinfoderare** un'arma o uno strumento costa **1 azione**. Anche indossare, togliere o spostare un oggetto richiede **1 azione**.
 * **Armatura:** Le protezioni forniscono un valore di **Armatura** (PF extra) che viene consumato **prima** dei PF base del personaggio.
 
-### Regola Lampo per la Magia
+> **Esempio:** Rogar possiede una spada che conferisce **+2** all'attacco (dal valore di 2 denari). Avendo **5** nell'Attitudine **Corpus**, una volta impugnata avrà un valore di **7** nelle prove di attacco in mischia. Effettua un attacco contro un nemico con **Armatura 3**: il dado dà `2`, ottenendo quindi **5 successi** ($7 - 2 = 5$), di cui **3** vengono assorbiti dall'armatura e **2** vengono sottratti ai PF dell'avversario.
+
+### Regola base per la Magia
+
 Quando un personaggio usa un incantesimo o un'arte magica in modo rapido:
+
 1. Dichiara quanti **Mana** spende (fino alla propria riserva attuale) e tira **1d10** su **Animus** (con eventuali bonus).
 2. Se il tiro **riesce**, l'efficacia dell'incantesimo (danni, cura, bonus, durata in turni o metri) è pari ai **successi ottenuti + Mana spesi** (arrotondati per eccesso, minimo **1**).
 3. Se il tiro **fallisce**, il Mana speso viene comunque consumato e l'incantesimo non produce l'effetto sperato (in caso di **10 critico**, il Magister applica una conseguenza negativa nella scena).
-
----
 
 ## 4. Ritmo di Gioco e Turni
 
 L'ordine d'azione segue il valore di **Celeritas** dal più alto al più basso.
 
 ### Tre Azioni Fisse per Turno
+
 Ogni personaggio dispone di **3 azioni per turno** con penalità fisse progressive (non conservabili ai turni successivi):
+
 * **1ª azione:** malus `0`
 * **2ª azione:** malus `-2`
 * **3ª azione:** malus `-3`
 
 Spostarsi (fino a **Celeritas** metri) costa **1 azione**; estrarre o rinfoderare un'arma costa **1 azione**.
 
+> **Esempio:** Rogar è in combattimento (con la spada già in pugno) e decide di usare tutte e 3 le sue azioni per attaccare: effettuerà la prima prova di attacco in mischia con valore **7** (Corpus `5` + `2` di bonus della spada), la seconda azione con valore **5** ($7 - 2$) e la terza azione con valore **4** ($7 - 3$). Se invece avesse avuto la spada nel fodero, avrebbe dovuto spendere la prima azione per estrarla, attaccando poi con la seconda (valore `5`) e con la terza (valore `4`).
+
 ### Riposo
+
 Sacrificando tutte le **3 azioni** del turno, il personaggio riposa e recupera (arrotondati per eccesso, minimo **1** per ciascuna risorsa):
+
 * **PF recuperati:** $\text{Corpus} / 3$
 * **Mana recuperato:** $\text{Animus} / 3$
 
 ### Fine della Partita o della Campagna
-L'avventura o la partita si conclude con la **morte dei personaggi** oppure con il **completamento dell'impresa** prefissata.
 
----
+L'avventura o la partita si conclude con la **morte dei personaggi** oppure con il **completamento dell'impresa** prefissata.
 
 ## 5. Tabella Rapida di Consultazione
 
@@ -114,8 +121,8 @@ L'avventura o la partita si conclude con la **morte dei personaggi** oppure con 
 | **PF massimi / Carico max** | $\text{Corpus} \times 2$ / Pari ai PF massimi |
 | **Movimento / Gittata** | $\text{Celeritas}$ metri per azione / $\text{Celeritas} \times 2$ metri |
 | **Denari iniziali / Mana** | $\text{Animus} \times 1$ / $\text{Animus} \times 3$ |
-| **Valore oggetti (lampo)** | `1` denaro per `+1` bonus / `1` cura / `1` danno |
+| **Valore oggetti** | `1` denaro per `+1` bonus / `1` cura / `1` danno |
 | **Prova (1d10)** | $\le \text{Attitudine + bonus}$ (`1` = critico +, `10` = critico -) |
 | **3 Azioni di turno** | Malus fissi: `0`, `-2`, `-3` (non conservabili; ordine per Celeritas) |
 | **Riposo (3 azioni)** | Recupera $\text{Corpus}/3$ PF e $\text{Animus}/3$ Mana (min. `1`, per eccesso) |
-| **Magia lampo** | Tiro su Animus; efficacia = $\text{Successi + Mana spesi}$ |
+| **Magia base** | Tiro su Animus; efficacia = $\text{Successi + Mana spesi}$ |
