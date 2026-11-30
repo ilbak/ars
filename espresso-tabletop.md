@@ -1,47 +1,122 @@
 ![ARS Espresso](https://github.com/ilbak/ars/blob/main/asset/2NUdKbg.png)
 # ARS Espresso Tabletop
-## v. 26.01
-<h4><a href='https://www.ilbak.it'>by Roberto "the Bak" Cananzi</a></h4>
+## v. 26.11
+### [by Roberto "the Bak" Cananzi](https://www.ilbak.it)
+
 ---
 
 The fast line. Only the three Attitudes for quick sessions and board games.
 
-A role-playing game is an improvised theatrical interpretation where each player portrays a character in the story for the simple pleasure of role-playing and writing the best story possible together (concept of de interpretatio). One player (the author of the story's "plot" and the game's referee) takes on the role of the Magister, guiding and narrating the development of the story. To ensure everything isn't just a wild hyperbole, it is customary to use a set of game rules that define parameters and limits for game situations. ARS Espresso is an ultra-light ruleset designed to bring role-playing to the simplicity and speed of a board game. This manual presents basic mechanics ready for play which, depending on the setting, can be expanded as desired.
+A roleplaying game is an activity in which each player portrays a character in a story for the sheer pleasure of roleplaying and crafting the best possible story together (the concept of *de interpretatio*: making choices driven by character portrayal rather than mere numerical game strategy). One player takes on the role of the **Magister**, author of the "plot" and referee of the game, guiding and narrating the unfolding story.
 
-1. The Character
-   
-Each player creates their character by distributing 10 Creation Points among the following three Attitudes and noting them on their character sheet, each with a minimum value of 1 and a maximum of 8:
+So that everything does not remain a mere flight of fancy, a game ruleset is used to define clear parameters and boundaries for in-game situations: each player thus becomes the keeper of their own rules and, above all, the keeper of the story.
 
-<img src="https://i.imgur.com/sfUTZJE.png" style="margin-top:30px;"> CORPUS Physical strength, endurance, and melee attacks.
+**ARS** (*All-purpose Roleplaying System*) is dedicated to narrative play, deliberately light and accessible, favoring the players' enjoyment in creating more compelling and plausible stories. It is ideal for everyone—young and old alike—whether experienced in roleplaying games or not, and offers variants suited for both tabletop play and live-action events.
 
-<img src="https://i.imgur.com/7hpixK6.png" style="margin-top:30px;"> CELERITAS Speed, precision, use of tools, and ranged attacks.
+> **General Rounding Rule:** All fractional calculations are rounded **up**, with a **minimum of 1** where applicable (such as recovery through resting).
 
-<img src="https://i.imgur.com/vkP4lCL.png" style="margin-top:30px;"> ANIMUS  Knowledge, communication, perception, and magical arts.
+## Table of Contents
 
-[NOTE] To create more or less advanced characters, the Magister may grant a higher or lower number of Creation Points: 5 for Weak, 10 for Normal, 15 for Experts, and 20 for Heroic characters.
+1. [The Character](#1-the-character)
+2. [Attitudes and Tests (1d10)](#2-attitudes-and-tests-1d10)
+3. [Equipment and Magic](#3-equipment-and-magic)
+4. [Game Pace and Turns](#4-game-pace-and-turns)
+5. [Quick Reference Table](#5-quick-reference-table)
 
-The player then notes:
+## 1. The Character
 
-Total Health Points (the character's health reserve: if it reaches zero, the character dies) as a value of Corpus x 2.
+Each player creates their character by distributing **10 Creation Points** among three **Attitudes** (minimum **1**, maximum **8**):
 
-Movement (spaces that can be crossed in one action) as a value of Celeritas.
+* **Corpus:** Physical strength, endurance, and melee attack.
+* **Celeritas:** Speed, precision, tool use, and ranged attack.
+* **Animus:** Knowledge, communication, perception, and magical arts.
 
-Range (applicable for weapons or ranged actions) as a value of Celeritas x 2.
+> **Starting Tiers (optional for the Magister):** `5` Weak · `10` Normal · `15` Expert · `20` Heroic.
 
-Starting Money as a value of Animus x 5.
+### Derived Values
 
-Mana (total reserve of magical power) as a value of Animus x 3.
+* **Hit Points (Max HP):** $\text{Corpus} \times 2$. If HP drops below `0` (or is depleted according to the Magister's ruling), the character dies and exits the game.
+* **Maximum Load:** Equal to the character's **Max HP** (maximum number of equipment items that can be carried).
+* **Movement:** Equal to the **Celeritas** value (measured in **meters** per action).
+* **Range:** Equal to $\text{Celeritas} \times 2$ (measured in **meters**).
+* **Starting Deniers:** Equal to $\text{Animus} \times 1$.
+* **Mana:** Equal to $\text{Animus} \times 3$ (total reserve of magical energy).
 
-[EXAMPLE] Luca creates his character, Rogar, a warrior who lives by his wits and travels the world. On his character sheet, he notes: 5 Corpus, 3 Celeritas, 2 Animus. This translates to 10 health points, 3 movement spaces, 6 range spaces, 25 starting money, and 6 mana.
+> **Example:** Rogar has **Corpus 5**, **Celeritas 3**, and **Animus 2**. He gets **10 Max HP**, maximum load **10**, Movement **3 meters**, Range **6 meters**, **2 starting deniers**, and **6 Mana**.
 
-2. Attitudes
-   
-When a player wishes to use their character's abilities for an action that could have advantages or disadvantages in the story (fighting, using tools, searching, etc.), they must perform an Attitude test related to the type of action taken by rolling a 10-faced die: if the result is equal to or lower than the value of the Attitude used (including any bonuses from Equipment), the test succeeds; otherwise, it fails. Each character can perform 3 actions in each game turn. The first action has no penalty, the second has a -2 penalty, and the third action has a -3 penalty. In an Attitude test, a result of 1 (called a positive critical) is an automatic success, while 10 is a disastrous failure (negative critical). The number of successes in the test is the difference between the value used in the test (with any bonuses) and the die result. Successes represent the effectiveness of the performed test: in combat tests, the number of hits will be the number of health points dealt to the opponent. In ranged tests (with targets beyond the adjacent spaces), every space beyond the Range value accumulates a -1 penalty to the test. In search tests (based on the Animus Attitude), it is the number of surrounding spaces in which the character reveals clues or secrets. In a competitive action between characters, the character with the most hits wins. In a cooperative action, half of the successes or failures obtained by one character are added to those of the character who initiated the action.
+## 2. Attitudes and Tests (1d10)
 
-[EXAMPLE] Rogar uses his Animus Attitude (2) to search around him. Luca rolls the die and gets a 1. Since the 1 on the die is lower than the value of 2, the action succeeds with 1 success. He indicates to the Magister the space where he will reveal clues, secrets, or traps.
+When a character performs a risky or significant action (fighting, searching, using an item, casting a spell), they make an **Attitude test** by rolling **1d10**.
 
-3. Equipment
-   
-Weapons and tools in the game add a bonus to the Attitude they are associated with (only for actions related to their use). Protections increase the armor value: extra health points consumed before the character's base health points are depleted. Spells transform mana into effects, as indicated in their description. Each character can carry a maximum number of equipment items equal to their current Health Points. The value of equipment is generally attributed at 10 money each: +1 bonus / point of damage dealt or healed / turn of magical effect granted / 1 extra meter of effect. If it is single-use, the value is halved. Equipment grants a maximum total bonus equal to the base value of the involved Attitude. Each item requires an action to be equipped, removed, or moved.
+* **Success:** The roll is **equal to or lower than** the value of the Attitude used (including any bonuses from equipment or the action itself).
+* **Positive Critical (`1`):** A roll of **1** is always an automatic success.
+* **Negative Critical (`10`):** A roll of **10** is always a disastrous failure.
+* **Margin of Success:** Upon success, the number of successes is given by:
 
-[EXAMPLE] Rogar is in a combat phase and uses his 3 actions in the first round to attack: he will perform his first melee attack test with a value of 7 (Corpus 5 + 2 bonus from a sword), the second action with a value of 5, and the third with a value of 4.
+$$
+\text{Successes} = \text{Attitude Value (with bonuses)} - \text{1d10 Roll}
+$$
+
+### Applying Successes
+
+* **Melee Combat:** Each success inflicts **1 point of damage** (subtracted first from the target's Armor and then from their HP).
+* **Ranged Attacks:** Each meter beyond **Range** applies a **`-1` penalty** to the roll. Successes indicate the damage inflicted.
+* **Search (Animus):** Successes indicate the radius in **meters** around the character within which clues, hidden details, or traps are detected.
+* **Competitive Actions:** Between two characters directly opposing each other, the one who achieves more successes wins.
+* **Cooperative Actions:** An assisting character may add **half of their successes** (or failures, rounded up) to those of the character performing the primary action.
+
+## 3. Equipment and Magic
+
+### Items, Bonuses, and Armor
+
+* **Quick Value Rule:** Each item costs **1 denier** per **`+1` bonus** granted, **1 HP healed**, or **1 point of damage** inflicted (e.g., a sword that grants `+3` to attack with Corpus costs **3 deniers**). Starting deniers ($\text{Animus} \times 1$) can only buy basic items; more powerful or rare items are reserved for rewards, discoveries, or advanced merchants.
+* **Attitude Bonuses:** Weapons and tools add a bonus to the associated Attitude **only** in actions related to their use. The total bonus gained from equipment **can never exceed** the base value of the boosted Attitude.
+* **Equipment Actions:** **Drawing** or **sheathing** a weapon or tool costs **1 action**. Putting on, removing, or moving an item also requires **1 action**.
+* **Armor:** Protections provide an **Armor** value (extra HP) that is depleted **before** the character's base HP.
+
+### Quick Magic Rule
+
+When a character uses a spell or magical art on the fly:
+
+1. Declare how much **Mana** is spent (up to their current reserve) and roll **1d10** on **Animus** (with any applicable bonuses).
+2. If the roll **succeeds**, the spell's effectiveness (damage, healing, bonus, duration in turns, or meters) equals **Successes achieved + Mana spent** (rounded up, minimum **1**).
+3. If the roll **fails**, the spent Mana is still consumed and the spell fails to produce the desired effect (on a **critical `10`**, the Magister applies a negative consequence to the scene).
+
+## 4. Game Pace and Turns
+
+Turn order follows **Celeritas** from highest to lowest.
+
+### Three Fixed Actions per Turn
+
+Each character has **3 actions per turn** with fixed progressive penalties (cannot be saved for subsequent turns):
+
+* **1st action:** `0` penalty
+* **2nd action:** `-2` penalty
+* **3rd action:** `-3` penalty
+
+Moving (up to **Celeritas** meters) costs **1 action**; drawing or sheathing a weapon costs **1 action**.
+
+### Resting
+
+By sacrificing all **3 actions** of the turn, the character rests and recovers (rounded up, minimum **1** for each resource):
+
+* **HP recovered:** $\text{Corpus} / 3$
+* **Mana recovered:** $\text{Animus} / 3$
+
+### End of the Game or Campaign
+
+The adventure or session ends with the **death of the characters** or the **completion of the quest**.
+
+## 5. Quick Reference Table
+
+| Entry | Formula / Quick Rule |
+| ----- | ----- |
+| **Creation Points** | `10` base (`1–8` per Attitude: Corpus, Celeritas, Animus) |
+| **Max HP / Max Load** | $\text{Corpus} \times 2$ / Equal to Max HP |
+| **Movement / Range** | $\text{Celeritas}$ meters per action / $\text{Celeritas} \times 2$ meters |
+| **Starting Deniers / Mana** | $\text{Animus} \times 1$ / $\text{Animus} \times 3$ |
+| **Item Value** | `1` denier per `+1` bonus / `1` heal / `1` damage |
+| **Test (1d10)** | $\le \text{Attitude + bonuses}$ (`1` = crit +, `10` = crit -) |
+| **3 Turn Actions** | Fixed penalties: `0`, `-2`, `-3` (cannot be saved; order by Celeritas) |
+| **Rest (3 actions)** | Recovers $\text{Corpus}/3$ HP and $\text{Animus}/3$ Mana (min. `1`, rounded up) |
+| **Quick Magic** | Roll on Animus; effectiveness = $\text{Successes + Mana spent}$ |
