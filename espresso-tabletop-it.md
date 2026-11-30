@@ -1,53 +1,121 @@
 ![ARS Espresso](https://github.com/ilbak/ars/blob/main/asset/2NUdKbg.png)
 # ARS Espresso Tabletop
-## v. 26.01
-<h4><a href='https://www.ilbak.it'>by Roberto "the Bak" Cananzi</a></h4>
+## v. 26.11
+### [by Roberto "the Bak" Cananzi](https://www.ilbak.it)
+
 ---
 
 La linea veloce. Solo le tre Attitudini per sessioni rapide e giochi da tavolo.
 
-Un *gioco di ruolo* è un'interpretazione teatrale improvvisata in cui ogni giocatore impersona un personaggio della storia per il semplice piacere di interpretarlo e scrivere insieme la migliore storia possibile (concetto di de interpretatio).
-Un giocatore (autore della "trama" della storia e arbitro del gioco) interpreta il ruolo del *Magister*, seguendo e narrando lo sviluppo della narrazione. Affinché tutto non sia solo un'iperbole fantasiosa, è consuetudine utilizzare un regolamento di gioco che definisca parametri e limiti per le situazioni di gioco.
-*ARS Espresso* è un regolamento ultra-leggero che vuole portare il gioco di ruolo alla semplicità e velocità del gioco da tavolo. Questo manuale presenta meccaniche di base pronte per il gioco e che, a seconda delle impostazioni, possono essere espanse a piacimento.
+Un gioco di ruolo è un'attività in cui ogni giocatore interpreta un personaggio della storia per il semplice piacere di interpretarlo e di scrivere insieme la migliore storia possibile (concetto di *de interpretatio*: fare scelte seguendo l'interpretazione del personaggio, e non solo la strategia numerica di gioco). Un giocatore interpreta il ruolo del **Magister**, autore della "trama" e arbitro del gioco, seguendo e narrando lo sviluppo della narrazione.
+
+Affinché tutto non sia solo un'iperbole fantasiosa, è consuetudine utilizzare un regolamento di gioco che definisca parametri e limiti chiari per le situazioni di gioco: ogni giocatore è così custode delle proprie regole e, soprattutto, custode della storia.
+
+**ARS** (*All-purpose Roleplaying System*) è dedicato al gioco narrativo, deliberatamente leggero e accessibile, a favore del gusto dei giocatori nel creare storie più avvincenti e plausibili. È ideale per tutti — giovani e meno giovani — abbiano già esperienza di gioco di ruolo o meno, e offre varianti pensate sia per il gioco al tavolo sia per eventi dal vivo.
+
+> **Regola generale di arrotondamento:** Tutti i calcoli frazionari si arrotondano **per eccesso**, con un **minimo di 1** dove applicabile (come nel recupero tramite riposo).
+
+---
+
+## Indice
+1. [Il Personaggio](#1-il-personaggio)
+2. [Attitudini e Prove (1d10)](#2-attitudini-e-prove-1d10)
+3. [Equipaggiamento e Magia](#3-equipaggiamento-e-magia)
+4. [Ritmo di Gioco e Turni](#4-ritmo-di-gioco-e-turni)
+5. [Tabella Rapida di Consultazione](#5-tabella-rapida-di-consultazione)
+
+---
 
 ## 1. Il Personaggio
-Ogni giocatore *crea il proprio personaggio dividendo 10 Punti di Creazione* dalle seguenti tre Attitudini e annotandoli sul proprio foglio del personaggio, ognuno con *un valore minimo di 1 e massimo di 8*:
 
-<img src="https://i.imgur.com/sfUTZJE.png" style="margin-top:30px;"> **CORPUS**
-Forza fisica, resistenza e attacco corpo a corpo.
+Ogni giocatore crea il proprio personaggio distribuendo **10 Punti Creazione** tra tre **Attitudini** (minimo **1**, massimo **8**):
 
-<img src="https://i.imgur.com/7hpixK6.png" style="margin-top:30px;"> **CELERITAS**
-Velocità, precisione, utilizzo di strumenti e attacco a distanza.
+* **Corpus:** Forza fisica, resistenza e attacco in mischia.
+* **Celeritas:** Velocità, precisione, uso di strumenti e attacco a distanza.
+* **Animus:** Conoscenza, comunicazione, percezione e arti magiche.
 
-<img src="https://i.imgur.com/vkP4lCL.png" style="margin-top:30px;"> **ANIMUS**
-Conoscenza, comunicazione, percezione e arti magiche.
+> **Livelli di partenza (opzionale per il Magister):** `5` Debole · `10` Normale · `15` Esperto · `20` Eroico.
 
-**[NOTA]** Per creare personaggi più o meno avanzati, il Magister può concedere un numero di Punti di Creazione maggiore o minore: 5 per i Deboli, 10 per i Normali, 15 per gli Esperti e 20 per gli Eroici.
+### Valori Derivati
+* **Punti Ferita (PF massimi):** $\text{Corpus} \times 2$. Se i PF scendono oltre lo `0` (o vengono esauriti secondo la gestione del Magister), il personaggio muore ed esce dal gioco.
+* **Carico massimo:** Pari ai **PF massimi** del personaggio (numero massimo di oggetti d'equipaggiamento trasportabili).
+* **Movimento:** Pari al valore di **Celeritas** (espresso in **metri** per azione).
+* **Gittata:** Pari a $\text{Celeritas} \times 2$ (espressa in **metri**).
+* **Denari iniziali:** Pari a $\text{Animus} \times 1$.
+* **Mana:** Pari a $\text{Animus} \times 3$ (riserva totale di energia magica).
 
-Il giocatore annota quindi:
-- *Punti Ferita Totali* (la riserva di salute del personaggio: se si azzera, il personaggio muore) come valore di Corpus x 2.
+> **Esempio:** Rogar ha **Corpus 5**, **Celeritas 3** e **Animus 2**. Ottiene **10 PF massimi**, carico massimo **10**, Movimento **3 metri**, Gittata **6 metri**, **2 denari iniziali** e **6 Mana**.
 
-- *Movimento* (spazi attraversabili in un'azione) come valore di Celeritas.
+---
 
-- *Gittata* (applicabile con armi o azioni a distanza) come valore di Celeritas x 2.
+## 2. Attitudini e Prove (1d10)
 
-- *Denaro Iniziale* come valore di Animus x 5.
+Quando un personaggio compie un'azione rischiosa o rilevante (combattere, cercare, usare un oggetto, lanciare un incantesimo), effettua una **prova di Attitudine** tirando **1d10**.
 
-- *Mana* (riserva totale di potere magico) come valore di Animus x 3.
+* **Successo:** Il tiro è **uguale o inferiore** al valore dell'Attitudine usata (sommando eventuali bonus dell'equipaggiamento o dell'azione).
+* **Critico positivo (`1`):** Il risultato **1** è sempre un successo automatico.
+* **Critico negativo (`10`):** Il risultato **10** è sempre un fallimento disastroso.
+* **Margine di successo:** In caso di successo, il numero di successi è dato da:
 
-**[ESEMPIO]** Luca crea il suo personaggio, Rogar, un guerriero che vive di espedienti e viaggia per il mondo. Sul suo foglio del personaggio annota: 5 Corpus, 3 Celeritas, 2 Animus. Questo si traduce in 10 punti ferita, 3 spazi di movimento, 6 spazi di gittata, 25 denari iniziali e 6 mana.
+$$\text{Successi} = \text{Valore Attitudine (con bonus)} - \text{Risultato del 1d10}$$
 
-## 2. Attitudini
-Quando un giocatore desidera utilizzare le abilità del suo personaggio per un'azione che potrebbe avere vantaggi o svantaggi nella storia (combattere, usare strumenti, cercare, ecc.), deve effettuare un *test sull'Attitudine* relativa al tipo di azione intrapresa tirando un dado a 10 facce: se il risultato è uguale o inferiore al valore dell'Attitudine utilizzata (considerando anche eventuali bonus dati, ad esempio, dall'Equipaggiamento), il test ha successo, altrimenti fallisce.
-Ogni personaggio può effettuare 3 azioni in ciascun turno di gioco. La prima azione non avrà penalità, la seconda una penalità di -2 e la terza azione una penalità di -3.
-In un test di Attitudine, il risultato di 1 (chiamato *critico positivo*) è il successo automatico dell'azione, mentre 10 è il fallimento disastroso (*critico negativo*). Il *numero di successi al test* è la differenza tra il valore utilizzato nel test (con eventuali bonus) e il risultato del dado.
-I successi rappresentano l'efficacia del test eseguito: nei *test di combattimento* il numero di colpi sarà il numero di punti ferita inflitti all'avversario. Nei *test a distanza* (con bersagli oltre gli spazi adiacenti a quello occupato) ogni spazio oltre il valore della Gittata *accumula un malus di -1 al test*. Nei *test di ricerca* (basati sull'Attitudine Animus) è il numero di spazi circostanti in cui il personaggio rivela indizi o segreti. In un'*azione competitiva* tra personaggi vince il personaggio che ottiene più colpi. In un'*azione cooperativa*, con un altro personaggio si sommano la metà dei successi o dei fallimenti ottenuti a quelli del personaggio che ha intrapreso per primo l'azione.
+### Applicazione dei successi
+* **Combattimento in mischia:** Ogni successo infligge **1 punto di danno** (scalato prima dall'Armatura del bersaglio e poi dai suoi PF).
+* **Attacchi a distanza:** Ogni metro oltre la **Gittata** applica un **malus di `-1`** al tiro. I successi indicano i danni inflitti.
+* **Ricerca (Animus):** I successi indicano il raggio in **metri** intorno al personaggio in cui si individuano indizi, dettagli nascosti o trappole.
+* **Azioni competitive:** Tra due personaggi che si affrontano direttamente, vince chi ottiene più successi.
+* **Azioni cooperative:** Un personaggio che aiuta può sommare **metà dei propri successi** (o fallimenti, arrotondati per eccesso) a quelli di chi compie l'azione principale.
 
-**[ESEMPIO]** Rogar usa la sua Attitudine Animus 2 per cercare intorno a sé. Luca tira il dado e ottiene 1. Essendo 1 del dado inferiore a 2 del valore utilizzato, l'azione ha successo con 1 successo. Indica al Magister lo spazio in cui rileverà indizi, segreti o trappole.
+---
 
-## 3. Equipaggiamento
-*Armi e attrezzi* nel gioco aggiungono un bonus all'Attitudine a cui sono associati (solo nelle azioni correlate al loro uso). Le *protezioni aumentano il valore dell'armatura*: punti ferita extra consumati prima che i punti ferita di base del personaggio siano esauriti. *Gli incantesimi trasformano il mana in effetti*, come indicato nella loro descrizione. Ogni personaggio può *portare un numero massimo di oggetti dell'equipaggiamento* pari al numero dei suoi attuali Punti Ferita.
-Il *valore dell'equipaggiamento* è genericamente attribuibile a 10 denari ciascuno: +1 bonus/punto ferita che infligge o cura/giro di effetto magico concesso/1 metro extra in cui l'azione ha effetto. Se è monouso, il valore è dimezzato.
-L'equipaggiamento concede un bonus totale massimo pari al valore base dell'Attitudine coinvolta. Ogni oggetto richiede un'azione per *essere messo, rimosso o spostato*.
+## 3. Equipaggiamento e Magia
 
-**[ESEMPIO]** Rogar è in una fase di combattimento e utilizza nel suo primo round le sue 3 azioni per attaccare: eseguirà il suo primo test di attacco corpo a corpo con il valore di 7 (Corpus 5 + 2 bonus dato da una spada), nella seconda azione il valore di 5 e nella terza di 4.
+### Oggetti, Bonus e Armatura
+* **Regola lampo sul valore:** Ogni oggetto vale **1 denaro** per ogni **+1 di bonus** concesso, **1 PF curato** o **1 punto di danno** inflitto (es. una spada che dà `+3` in attacco con Corpus costa **3 denari**). Con i denari iniziali ($\text{Animus} \times 1$) si acquistano solo oggetti basilari; oggetti più potenti o rari sono riservati a ricompense, scoperte o mercanti avanzati.
+* **Bonus alle Attitudini:** Armi e strumenti aggiungono un bonus all'Attitudine associata **solo** nelle azioni relative al loro uso. Il bonus totale ottenuto dall'equipaggiamento **non può mai superare** il valore base dell'Attitudine potenziata.
+* **Azioni di equipaggiamento:** **Estrarre** o **rinfoderare** un'arma o uno strumento costa **1 azione**. Anche indossare, togliere o spostare un oggetto richiede **1 azione**.
+* **Armatura:** Le protezioni forniscono un valore di **Armatura** (PF extra) che viene consumato **prima** dei PF base del personaggio.
+
+### Regola Lampo per la Magia
+Quando un personaggio usa un incantesimo o un'arte magica in modo rapido:
+1. Dichiara quanti **Mana** spende (fino alla propria riserva attuale) e tira **1d10** su **Animus** (con eventuali bonus).
+2. Se il tiro **riesce**, l'efficacia dell'incantesimo (danni, cura, bonus, durata in turni o metri) è pari ai **successi ottenuti + Mana spesi** (arrotondati per eccesso, minimo **1**).
+3. Se il tiro **fallisce**, il Mana speso viene comunque consumato e l'incantesimo non produce l'effetto sperato (in caso di **10 critico**, il Magister applica una conseguenza negativa nella scena).
+
+---
+
+## 4. Ritmo di Gioco e Turni
+
+L'ordine d'azione segue il valore di **Celeritas** dal più alto al più basso.
+
+### Tre Azioni Fisse per Turno
+Ogni personaggio dispone di **3 azioni per turno** con penalità fisse progressive (non conservabili ai turni successivi):
+* **1ª azione:** malus `0`
+* **2ª azione:** malus `-2`
+* **3ª azione:** malus `-3`
+
+Spostarsi (fino a **Celeritas** metri) costa **1 azione**; estrarre o rinfoderare un'arma costa **1 azione**.
+
+### Riposo
+Sacrificando tutte le **3 azioni** del turno, il personaggio riposa e recupera (arrotondati per eccesso, minimo **1** per ciascuna risorsa):
+* **PF recuperati:** $\text{Corpus} / 3$
+* **Mana recuperato:** $\text{Animus} / 3$
+
+### Fine della Partita o della Campagna
+L'avventura o la partita si conclude con la **morte dei personaggi** oppure con il **completamento dell'impresa** prefissata.
+
+---
+
+## 5. Tabella Rapida di Consultazione
+
+| Voce | Formula / Regola Rapida |
+| :--- | :--- |
+| **Punti Creazione** | `10` base (`1–8` per Attitudine: Corpus, Celeritas, Animus) |
+| **PF massimi / Carico max** | $\text{Corpus} \times 2$ / Pari ai PF massimi |
+| **Movimento / Gittata** | $\text{Celeritas}$ metri per azione / $\text{Celeritas} \times 2$ metri |
+| **Denari iniziali / Mana** | $\text{Animus} \times 1$ / $\text{Animus} \times 3$ |
+| **Valore oggetti (lampo)** | `1` denaro per `+1` bonus / `1` cura / `1` danno |
+| **Prova (1d10)** | $\le \text{Attitudine + bonus}$ (`1` = critico +, `10` = critico -) |
+| **3 Azioni di turno** | Malus fissi: `0`, `-2`, `-3` (non conservabili; ordine per Celeritas) |
+| **Riposo (3 azioni)** | Recupera $\text{Corpus}/3$ PF e $\text{Animus}/3$ Mana (min. `1`, per eccesso) |
+| **Magia lampo** | Tiro su Animus; efficacia = $\text{Successi + Mana spesi}$ |
