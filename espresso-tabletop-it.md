@@ -1,4 +1,4 @@
-![ARS Espresso](https://github.com/ilbak/ars/blob/main/asset/2NUdKbg.png)
+deek![ARS Espresso](https://github.com/ilbak/ars/blob/main/asset/2NUdKbg.png)
 # ARS Espresso Tabletop
 ## v. 26.11
 ### [by Roberto "the Bak" Cananzi](https://www.ilbak.it)
@@ -78,7 +78,7 @@ $$
 - **Regola base sul valore:** Ogni oggetto vale **1 denaro** per ogni **+1 di bonus** concesso, **1 PF curato** o **1 punto di danno** inflitto (es. una spada che dà `+3` in attacco con Corpus costa **3 denari**). Con i denari iniziali ($\text{Animus} \times 1$) si acquistano solo oggetti basilari; oggetti più potenti o rari sono riservati a ricompense, scoperte o mercanti avanzati.
 - **Bonus alle Attitudini:** Armi e strumenti aggiungono un bonus all'Attitudine associata **solo** nelle azioni relative al loro uso. Il bonus totale ottenuto dall'equipaggiamento **non può mai superare** il valore base dell'Attitudine potenziata.
 - **Azioni di equipaggiamento:** **Estrarre** o **rinfoderare** un'arma o uno strumento costa **1 azione**. Anche indossare, togliere o spostare un oggetto richiede **1 azione**.
-- **Armatura:** Le protezioni forniscono un valore di **Armatura** (PF extra) che viene consumato **prima** dei PF base del personaggio.
+- **Armatura:** Le protezioni forniscono una riserva massima di **Armatura** (PF extra) che viene consumata **prima** dei PF base del personaggio. Durante il riposo, la riserva di Armatura si recupera in parallelo ai PF fino al proprio valore massimo.
 
 > **Esempio:** Rogar possiede una spada che conferisce **+2** all'attacco (dal valore di 2 denari). Avendo **5** nell'Attitudine **Corpus**, una volta impugnata avrà un valore di **7** nelle prove di attacco in mischia. Effettua un attacco contro un nemico con **Armatura 3**: il dado dà `2`, ottenendo quindi **5 successi** ($7 - 2 = 5$), di cui **3** vengono assorbiti dall'armatura e **2** vengono sottratti ai PF dell'avversario.
 
@@ -109,9 +109,9 @@ Spostarsi (fino a **Celeritas** metri) costa **1 azione**; estrarre o rinfoderar
 
 ### Riposo
 
-Sacrificando tutte le **3 azioni** del turno, il personaggio riposa e recupera (arrotondati per eccesso, minimo **1** per ciascuna risorsa):
+Sacrificando tutte le **3 azioni** del turno, il personaggio riposa e recupera (arrotondati per eccesso, minimo **1** per ciascuna risorsa, fino ai rispettivi massimi):
 
-- **PF recuperati:** $\text{Corpus} / 3$
+- **PF e Armatura recuperati:** $\text{Corpus} / 3$
 - **Mana recuperato:** $\text{Animus} / 3$
 
 ### Fine della Partita o della Campagna
@@ -129,5 +129,5 @@ L'avventura o la partita si conclude con la **morte dei personaggi** oppure con 
 | **Valore oggetti** | `1` denaro per `+1` bonus / `1` cura / `1` danno |
 | **Prova (1d10)** | $\le \text{Attitudine + bonus}$ (`1` = critico +, `10` = critico -) |
 | **3 Azioni di turno** | Malus fissi: `0`, `-2`, `-3` (non conservabili; ordine per Celeritas) |
-| **Riposo (3 azioni)** | Recupera $\text{Corpus}/3$ PF e $\text{Animus}/3$ Mana (min. `1`, per eccesso) |
+| **Riposo (3 azioni)** | Recupera $\text{Corpus}/3$ PF e Armatura, $\text{Animus}/3$ Mana (min. `1`, per eccesso) |
 | **Magia base** | Tiro su Animus; efficacia = $\text{Successi + Mana spesi}$ |
