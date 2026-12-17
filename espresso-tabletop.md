@@ -20,7 +20,7 @@ So that everything does not become mere fanciful hyperbole, it is customary to u
 ## Table of Contents
 
 1. [The Character](#1-the-character)
-2. [Attitudes and Tests (1d10)](#2-attitudes-and-tests-1d10)
+2. [Attitudes and Tests](#2-attitudes-and-tests)
 3. [Equipment and Magic](#3-equipment-and-magic)
 4. [Game Pace and Turns](#4-game-pace-and-turns)
 5. [Quick Reference Table](#5-quick-reference-table)
@@ -46,7 +46,7 @@ Each player creates their character by distributing **10 Creation Points** among
 
 > **Example:** Luca creates his character: *"Rogar is a warrior who lives by his wits and travels the world"*. He will note on his sheet: **Corpus 5**, **Celeritas 3**, and **Animus 2**. He therefore has **10 Max HP**, maximum load **10**, Movement **3 meters**, Range **6 meters**, **2 starting deniers**, and **6 Mana**.
 
-## 2. Attitudes and Tests (1d10)
+## 2. Attitudes and Tests
 
 When a character performs a risky or significant action (fighting, searching, using an item, casting a spell), they make an **Attitude test** by rolling **the 10-sided die**.
 
@@ -56,7 +56,7 @@ When a character performs a risky or significant action (fighting, searching, us
 - **Margin of Success:** On a success, the number of successes is given by:
 
 $$
-\text{Successes} = \text{Attitude Value (with bonuses)} - \text{1d10 Roll}
+\text{Successes} = \text{Attitude Value (with bonuses)} - \text{roll of a 10-sided dice}
 $$
 
 > **Difficulty Levels (optional, at the Magister's discretion):** The Magister may optionally apply difficulty levels as a bonus or penalty to the test to indicate a particularly favourable or unfavourable condition for completing the action (`1` Weak · `3` Moderate · `5` Considerable · `10` Complex). They are not necessary because the game system is already self-balancing, but they offer the Magister more room for action and customization.
@@ -86,7 +86,7 @@ $$
 
 When a character uses a spell or magical art on the fly:
 
-1. Declare how much **Mana** is spent (up to their current reserve) and roll **1d10** on **Animus** (with any applicable bonuses).
+1. Declare how much **Mana** is spent (up to their current reserve) and roll **10 sided dice** on **Animus** (with any applicable bonuses).
 2. If the roll **succeeds**, the spell's effectiveness (damage, healing, bonus, duration in turns, or meters) equals **Successes achieved + Mana spent** (rounded up, minimum **1**).
 3. If the roll **fails**, the spent Mana is still consumed and the spell fails to produce the desired effect (on a **critical `10`**, the Magister applies a negative consequence to the scene).
 
@@ -127,7 +127,7 @@ The adventure or session ends with the **death of the characters** or the **comp
 | **Movement / Range** | $\text{Celeritas}$ meters per action / $\text{Celeritas} \times 2$ meters |
 | **Starting Deniers / Mana** | $\text{Animus} \times 1$ / $\text{Animus} \times 3$ |
 | **Item Value** | `1` denier per `+1` bonus / `1` heal / `1` damage |
-| **Test (1d10)** | $\le \text{Attitude + bonuses}$ (`1` = crit +, `10` = crit -) |
+| **Test (10 sided dice)** | $\le \text{Attitude + bonuses}$ (`1` = crit +, `10` = crit -) |
 | **3 Turn Actions** | Fixed penalties: `0`, `-2`, `-3` (cannot be saved; order by Celeritas) |
 | **Rest (3 actions)** | Recovers $\text{Corpus}/3$ HP and Armor, $\text{Animus}/3$ Mana (min. `1`, rounded up) |
 | **Quick Magic** | Roll on Animus; effectiveness = $\text{Successes + Mana spent}$ |
