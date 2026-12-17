@@ -1,4 +1,6 @@
-# ARS — All-purpose Roleplaying System
+# ![ARS - All-purpose Roleplaying System](asset/arsetto.png)
+
+### ARS — All-purpose Roleplaying System
 
 **by [Roberto "the Bak" Cananzi](https://www.ilbak.it)**
 
@@ -8,21 +10,28 @@ ARS is a roleplaying system built for **simplicity and adaptability** in every p
 
 Born in 2005 from an idea by Roberto "the BaK" Cananzi (www.ilbak.it), who every year oversees the edition and development of new manuals.
 
-ARS provides a **balanced and accessible foundation** for any kind of game you want to create: roleplaying games, tactical games, narrative games, party games and live games.
+ARS provides a **balanced and accessible foundation** for any kind of game you want to create: roleplaying games, tactical games, narrative games, party games, and live games.
 
 The system is based on one simple idea: every character in a story can be defined by a set of three core values called **Attitudes**:
 
 ---
 
-### 🛡️ **CORPUS** - Physical strength, endurance and melee attack
-### ⚡ **CELERITAS** - Speed, precision, tool use and ranged attack
-### 👁️ **ANIMUS** - Knowledge, communication, perception and magical arts
+### 🛡️ **CORPUS** — Physical strength, endurance, and melee attack
+### ⚡ **CELERITAS** — Speed, precision, tool use, and ranged attack
+### 👁️ **ANIMUS** — Knowledge, communication, perception, and magical arts
 
 ---
 
 By simply dividing a starting value among these three Attitudes, a character is already outlined and balanced within the story.
 
 Each character is also self-sufficient thanks to an optional **game referee** figure: the character already has defined values to compare against for every kind of action.
+
+---
+
+## Quick Start
+
+## ➡️ [Basic Rules](espresso-tabletop.md)
+## ➡️ [Magister Expansion](espresso-magister.md)
 
 ---
 
